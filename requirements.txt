@@ -1,0 +1,8 @@
+# dedu requirements
+# No external dependencies required - uses only Python standard library
+# 
+# For development/testing:
+# pip install -r requirements.txt
+#
+# Optional: pytest for running tests
+pytest>=7.0.0; python_version >= '3.6'
